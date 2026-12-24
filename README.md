@@ -10,6 +10,8 @@
 
 ---
 
+> **LottieFlex is launching soon.** The website and the editor open at launch; this library already works today.
+
 A Lottie animation shows nothing until it has loaded — an empty box, and for good if the file cannot play. A
 **LottieFlex poster** is one frame of the animation, saved as a WebP image **inside the file itself**.
 `LottieFlexPoster` shows it while [lottie-ios](https://github.com/airbnb/lottie-ios) loads the animation and keeps it
