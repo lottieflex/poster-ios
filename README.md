@@ -137,3 +137,5 @@ description is in the [web library's README](https://www.npmjs.com/package/@lott
 ## License
 
 MIT © [LottieFlex](https://lottieflex.com/)
+
+The LottieFlex and NeoLottie names and logos belong to LottieFlex. The MIT License covers the code only, not the names or logos.
